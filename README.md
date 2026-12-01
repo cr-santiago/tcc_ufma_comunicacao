@@ -3,8 +3,11 @@
 Este repositório contém dados complementares utilizados na pesquisa de mestrado do Programa de Pós-Graduação em Comunicação da Universidade Federal do Maranhão (UFMA).
 
 **Título da pesquisa:** Assessoria de comunicação e a dinâmica das mídias sociais: o Instagram como estratégia de visibilidade e interação do Incra com seus públicos
+
 **Autora:** Cristiane Rocha Santiago Finotti
+
 **Orientador:** Prof. Dr. Márcio Carneiro dos Santos  
+
 **Ano:** 2026
 
 ---

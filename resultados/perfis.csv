@@ -1,0 +1,28 @@
+﻿perfil_id,nome,usuario,categoria,verificado,privada,seguidores,seguindo,total_posts_conta,posts_coletados_declarado,janela_declarada_titulo,data_coleta,resumo_eng_total,resumo_taxa_eng_pct,sent_total,sent_pos,sent_neu,sent_neg,arquivo_origem,posts_lidos
+incra_al,Incra Alagoas,@incraal,Digital creator,Nao,Nao,2231,228,247,30,30.0,2026-03-20,1658,2.47721500074705,796,55,740,1,incra_al.xlsx,30
+incra_amapa,INCRA NO AMAPÁ,@incra.amapa,None,Nao,Nao,1694,472,406,30,30.0,2026-03-20,3555,6.99527744982291,912,89,823,0,incra_amapa.xlsx,30
+incra_amazonas,Incra Amazonas,@incra.am,Public & Government Service,Nao,Nao,3291,276,354,30,62.0,2026-05-07,3939,3.9896687936797326,59,29,23,7,incra_amazonas.xlsx,30
+incra_bahia,Incra Bahia,@incrabahia,Region,Nao,Nao,10872,233,1069,30,30.0,2026-03-20,3822,1.17181751287712,772,35,734,3,incra_bahia.xlsx,30
+incra_ceara,Incra Ceará,@incra.ceara,N/A,Nao,Nao,4904,49,1059,30,30.0,2026-03-20,1968,1.33768352365416,696,26,666,4,incra_ceara.xlsx,30
+incra_df,Incra no DF e Entorno,@incradf,None,Nao,Nao,6869,101,775,30,30.0,2026-03-20,15121,7.3377978356869,903,57,845,1,incra_df.xlsx,30
+incra_es,Incra/ES,@incra.es,Government organization,Nao,Nao,3368,2852,390,30,30.0,2026-03-20,2775,2.74643705463183,742,20,721,1,incra_es.xlsx,30
+incra_goias,Incra Goiás,@incragoias,Product/service,Nao,Nao,6865,600,1124,30,30.0,2026-03-20,3481,1.6902160718621,810,23,779,8,incra_goias.xlsx,30
+incra_maranhao,Incra-MA,@incra.maranhao,Law Enforcement Agency,Nao,Nao,3091,581,230,30,30.0,2026-03-20,5626,6.06707645853553,931,75,852,4,incra_maranhao.xlsx,30
+incra_msf,Incra Médio São Francisco,@incramsf,None,Nao,Nao,1341,121,427,30,30.0,2026-03-20,6505,16.1695252299279,124,65,57,2,incra_msf.xlsx,30
+incra_nordestedopara,Incra Belém - SR 01,@incranordestedopara,None,Nao,Nao,3823,204,279,30,30.0,2026-03-20,3832,3.34118057372046,827,53,774,0,incra_nordestedopara.xlsx,30
+incra_oficial,Incra oficial,@incra.oficial,N/A,Nao,Nao,94916,244,3716,30,30.0,2026-03-20,11993,0.421179428828297,907,42,858,7,incra_oficial.xlsx,30
+incra_paraiba,Incra Paraíba,@incra_paraiba,Government organization,Nao,Nao,2836,294,1285,30,30.0,2026-03-20,370,0.43488481429243103,134,1,133,0,incra_paraiba.xlsx,30
+incra_parana,Incra Paraná,@incra_parana,Government organization,Nao,Nao,2660,186,963,30,30.0,2026-03-20,5901,7.394736842105259,799,45,753,1,incra_parana.xlsx,30
+incra_pe,INCRA PE,@incra_pe,Government Agencies,Nao,Nao,9875,238,1193,30,30.0,2026-03-20,8909,3.00725738396625,141,79,58,4,incra_pe.xlsx,30
+incra_piaui,Incra no Piauí,@incrapiaui,None,Nao,Nao,2456,177,493,30,30.0,2026-03-20,1862,2.5271444082519,55,29,25,1,incra_piaui.xlsx,30
+incra_rj,INCRA.RJ,@incra.rj,None,Nao,Nao,2601,37,612,30,30.0,2026-03-20,1817,2.32859156734589,50,37,12,1,incra_rj.xlsx,30
+incra_rn,INCRA RN,@incrarn,None,Nao,Nao,5587,173,635,30,30.0,2026-03-20,2500,1.49155778294851,83,55,24,4,incra_rn.xlsx,30
+incra_rondonia,Incra Rondônia | REGULARIZAÇÃO FUNDIÁRIA * ASSENTAMENTOS RURAIS,@incra_rondonia,Government organization,Nao,Nao,4854,482,842,30,30.0,2026-03-20,2517,1.7284713638236497,45,21,23,1,incra_rondonia.xlsx,30
+incra_roraima,Incra em Roraima,@incra_roraima,None,Nao,Nao,2771,71,388,30,30.0,2026-03-20,2212,2.66089257789005,86,64,22,0,incra_roraima.xlsx,30
+incra_rs,Incra/RS,@incra_rs,Public & Government Service,Nao,Nao,2787,159,699,30,,,3363,4.02224614280589,34,15,18,1,incra_rs.xlsx,30
+incra_sc,Incra Santa Catarina,@incrasc,None,Nao,Nao,3664,2028,917,30,30.0,2026-03-20,2658,2.41812227074236,49,26,20,3,incra_sc.xlsx,30
+incra_sergipe,INCRA / SERGIPE,@incra_sergipe,None,Nao,Nao,13377,4904,526,30,30.0,2026-03-20,4793,1.19433854127732,98,77,19,2,incra_sergipe.xlsx,30
+incra_sp,Incra São Paulo,@incra.sp,Government organization,Nao,Nao,6086,187,1341,30,30.0,2026-03-20,4157,2.2768101654069497,56,26,28,2,incra_sp.xlsx,30
+incra_srms,Incra-SRMS,@incrasrms,None,Nao,Nao,1471,25,397,30,30.0,2026-03-20,2512,5.69227283027419,36,19,17,0,incra_srms.xlsx,30
+incra_sudestedopara,Incra Sudeste do Pará 🍃,@incra_sudestedopara,None,Nao,Nao,2802,27,376,30,30.0,2026-03-20,2063,2.45419938139424,86,61,25,0,incra_sudestedopara.xlsx,30
+incra_tocantins,Incra - Tocantins,@incratocantins,None,Nao,Nao,683,47,64,30,30.0,2026-03-20,3262,15.9199609565642,77,23,46,8,incra_tocantins.xlsx,30
